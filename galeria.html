@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería | Finca El Progreso</title>
+  <meta name="description" content="Galería fotográfica de Finca El Progreso: ganado, corrales, pastizales, ordeño, personal e instalaciones." />
+
+  <!-- Fuentes de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ==================== ENCABEZADO / NAVEGACIÓN ==================== -->
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-logo">🐄</span>
+        <span>
+          Finca El Progreso
+          <span class="marca-sub">LECHE Y CARNE BOVINA</span>
+        </span>
+      </a>
+
+      <button class="boton-hamburguesa" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="galeria.html" class="activo" aria-current="page">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="fondo-overlay"></div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO SECUNDARIO ==================== -->
+    <section class="hero hero-interno">
+  <div class="hero-contenido">
+        <h1>Galería</h1>
+        <p>Un recorrido visual por nuestra finca</p>
+        <p class="migas"><a href="index.html">Inicio</a> / Galería</p>
+      </div>
+    </section>
+
+    <!-- ==================== GALERÍA CON FILTROS ==================== -->
+    <section class="seccion-galeria">
+      <div class="contenedor">
+        <h2 class="titulo-seccion fade-in">Momentos de Finca El Progreso</h2>
+        <p class="subtitulo-seccion fade-in">Filtra por categoría para ver más de cerca cada área de nuestra finca</p>
+
+        <!-- Filtros de categoría -->
+        <div class="filtros-galeria fade-in">
+          <button class="filtro-boton activo" data-categoria="todas">Todas</button>
+          <button class="filtro-boton" data-categoria="ganado">Ganado</button>
+          <button class="filtro-boton" data-categoria="corrales">Corrales</button>
+          <button class="filtro-boton" data-categoria="pastizales">Pastizales</button>
+          <button class="filtro-boton" data-categoria="ordeno">Ordeño</button>
+          <button class="filtro-boton" data-categoria="personal">Personal</button>
+          <button class="filtro-boton" data-categoria="instalaciones">Instalaciones</button>
+        </div>
+
+        <!-- Cuadrícula de imágenes -->
+        <div class="galeria-grid">
+
+          <figure class="galeria-item fade-in" data-categoria="ganado">
+            <img src="https://placehold.co/600x600/2d5a27/f5f0e6?text=Ganado+Holstein" alt="Ganado Holstein pastando en la finca" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Ganado Holstein</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="ganado">
+            <img src="https://placehold.co/600x600/2d5a27/f5f0e6?text=Ganado+Brahman" alt="Ganado Brahman en los potreros" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Ganado Brahman</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="ganado">
+            <img src="https://placehold.co/600x600/2d5a27/f5f0e6?text=Terneros" alt="Terneros recién nacidos en la finca" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Terneros</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="corrales">
+            <img src="https://placehold.co/600x600/8b5e3c/f5f0e6?text=Corral+de+Manejo" alt="Corral de manejo para el ganado" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Corral de Manejo</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="corrales">
+            <img src="https://placehold.co/600x600/8b5e3c/f5f0e6?text=Corral+de+Espera" alt="Corral de espera previo al ordeño" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Corral de Espera</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="pastizales">
+            <img src="https://placehold.co/600x600/4a7c43/ffffff?text=Pastizal+Norte" alt="Pastizal natural en el sector norte de la finca" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Pastizal Norte</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="pastizales">
+            <img src="https://placehold.co/600x600/4a7c43/ffffff?text=Pastizal+Sur" alt="Pastizal natural en el sector sur de la finca" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Pastizal Sur</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="ordeno">
+            <img src="https://placehold.co/600x600/2d5a27/f5f0e6?text=Sala+de+Ordeño" alt="Sala de ordeño mecanizada" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Sala de Ordeño</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="ordeno">
+            <img src="https://placehold.co/600x600/2d5a27/f5f0e6?text=Ordeño+Matutino" alt="Proceso de ordeño matutino" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Ordeño Matutino</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="personal">
+            <img src="https://placehold.co/600x600/8b5e3c/f5f0e6?text=Equipo+de+Campo" alt="Equipo de trabajo de campo de la finca" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Equipo de Campo</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="personal">
+            <img src="https://placehold.co/600x600/8b5e3c/f5f0e6?text=Personal+T%C3%A9cnico" alt="Personal técnico veterinario de la finca" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Personal Técnico</span></figcaption>
+          </figure>
+
+          <figure class="galeria-item fade-in" data-categoria="instalaciones">
+            <img src="https://placehold.co/600x600/4a7c43/ffffff?text=Establo+Principal" alt="Establo principal de la finca" loading="lazy" />
+            <figcaption class="galeria-overlay"><span>Establo Principal</span></figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== PIE DE PÁGINA ==================== -->
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div class="pie-columna">
+          <div class="pie-logo">
+            <span>🐄</span>
+            <span>Finca El Progreso</span>
+          </div>
+          <p>Empresa familiar dominicana dedicada a la producción de leche y carne bovina desde hace más de 25 años.</p>
+          <div class="pie-redes">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">📘</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://wa.me/18095551234" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div class="pie-columna">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+          </ul>
+        </div>
+
+        <div class="pie-columna">
+          <h4>Contacto</h4>
+          <p>📍 Santiago de los Caballeros, República Dominicana</p>
+          <p>📞 (809) 555-1234</p>
+          <p>✉️ info@fincaelprogreso.do</p>
+        </div>
+
+        <div class="pie-columna">
+          <h4>Horario</h4>
+          <p>Lunes a Viernes: 7:00 am - 5:00 pm</p>
+          <p>Sábado: 7:00 am - 1:00 pm</p>
+          <p>Domingo: Cerrado</p>
+        </div>
+      </div>
+
+      <div class="pie-inferior">
+        <p>&copy; <span id="anio-actual"></span> Finca El Progreso. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón volver arriba -->
+  <button class="boton-arriba" aria-label="Volver arriba">↑</button>
+
+  <!-- JS principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>

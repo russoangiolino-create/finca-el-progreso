@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Finca El Progreso</title>
+  <meta name="description" content="Contáctanos: dirección, teléfono, correo y horario de atención de Finca El Progreso en Santiago de los Caballeros, República Dominicana." />
+
+  <!-- Fuentes de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ==================== ENCABEZADO / NAVEGACIÓN ==================== -->
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-logo"></span>
+        <span>
+          Finca El Progreso
+          <span class="marca-sub">LECHE Y CARNE BOVINA</span>
+        </span>
+      </a>
+
+      <button class="boton-hamburguesa" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html" class="activo" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="fondo-overlay"></div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO SECUNDARIO ==================== -->
+    <section class="hero hero-interno">
+  <div class="hero-contenido">
+        <h1>Contacto</h1>
+        <p>Estamos para atenderte, escríbenos o visítanos</p>
+        <p class="migas"><a href="index.html">Inicio</a> / Contacto</p>
+      </div>
+    </section>
+
+    <!-- ==================== INFORMACIÓN Y FORMULARIO ==================== -->
+    <section class="seccion-contacto">
+      <div class="contenedor contacto-grid">
+
+        <!-- Columna izquierda: información de contacto -->
+        <div class="fade-in">
+          <h2 class="titulo-seccion" style="text-align:left; margin-bottom: 1.6rem;">Información de Contacto</h2>
+
+          <div class="info-contacto-lista">
+            <div class="info-contacto-item">
+              <span class="icono-contacto">📍</span>
+              <div>
+                <h4>Dirección</h4>
+                <p>Km 8, Carretera Santiago - Tamboril, Santiago de los Caballeros, República Dominicana</p>
+              </div>
+            </div>
+
+            <div class="info-contacto-item">
+              <span class="icono-contacto">📞</span>
+              <div>
+                <h4>Teléfono</h4>
+                <p>(809) 555-1234</p>
+              </div>
+            </div>
+
+            <div class="info-contacto-item">
+              <span class="icono-contacto">✉️</span>
+              <div>
+                <h4>Correo Electrónico</h4>
+                <p>info@fincaelprogreso.do</p>
+              </div>
+            </div>
+
+            <div class="info-contacto-item">
+              <span class="icono-contacto">🕒</span>
+              <div>
+                <h4>Horario de Atención</h4>
+                <p>Lunes a Viernes: 7:00 am - 5:00 pm<br />Sábado: 7:00 am - 1:00 pm<br />Domingo: Cerrado</p>
+              </div>
+            </div>
+          </div>
+
+          <h4 style="color: var(--verde-oscuro); margin-bottom: 0.8rem;">Síguenos en Redes Sociales</h4>
+          <div class="redes-contacto">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">📘</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://wa.me/18095551234" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <!-- Columna derecha: formulario simulado -->
+        <div class="fade-in">
+          <form class="formulario-contacto" id="formulario-contacto" novalidate>
+            <h2 class="titulo-seccion" style="text-align:left; margin-bottom: 1.6rem;">Envíanos un Mensaje</h2>
+
+            <div class="mensaje-exito" role="status">
+              ¡Gracias por escribirnos! Hemos recibido tu mensaje y te responderemos a la brevedad.
+            </div>
+
+            <div class="campo-formulario">
+              <label for="campo-nombre">Nombre Completo</label>
+              <input type="text" id="campo-nombre" name="nombre" placeholder="Escribe tu nombre" required />
+              <span class="mensaje-error">Por favor ingresa un nombre válido (mínimo 3 caracteres).</span>
+            </div>
+
+            <div class="campo-formulario">
+              <label for="campo-correo">Correo Electrónico</label>
+              <input type="email" id="campo-correo" name="correo" placeholder="tucorreo@ejemplo.com" required />
+              <span class="mensaje-error">Por favor ingresa un correo electrónico válido.</span>
+            </div>
+
+            <div class="campo-formulario">
+              <label for="campo-telefono">Teléfono</label>
+              <input type="tel" id="campo-telefono" name="telefono" placeholder="(809) 000-0000" required />
+              <span class="mensaje-error">Por favor ingresa un número de teléfono válido.</span>
+            </div>
+
+            <div class="campo-formulario">
+              <label for="campo-mensaje">Mensaje</label>
+              <textarea id="campo-mensaje" name="mensaje" placeholder="Escribe tu mensaje o consulta" required></textarea>
+              <span class="mensaje-error">Por favor ingresa un mensaje de al menos 10 caracteres.</span>
+            </div>
+
+            <button type="submit" class="boton boton-primario" style="width: 100%;">Enviar Mensaje</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Mapa de Google Maps -->
+      <div class="contenedor">
+        <div class="mapa-contenedor fade-in">
+          <iframe
+            src="https://maps.google.com/maps?q=Santiago%20de%20los%20Caballeros%2C%20Rep%C3%BAblica%20Dominicana&t=&z=12&ie=UTF8&iwloc=&output=embed"
+            title="Ubicación de Finca El Progreso en Santiago de los Caballeros"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Mapa de Google Maps con la ubicación de Santiago de los Caballeros, República Dominicana">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== PIE DE PÁGINA ==================== -->
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div class="pie-columna">
+          <div class="pie-logo">
+            <span>🐄</span>
+            <span>Finca El Progreso</span>
+          </div>
+          <p>Empresa familiar dominicana dedicada a la producción de leche y carne bovina desde hace más de 25 años.</p>
+          <div class="pie-redes">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">📘</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://wa.me/18095551234" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <div class="pie-columna">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+          </ul>
+        </div>
+
+        <div class="pie-columna">
+          <h4>Contacto</h4>
+          <p>📍 Santiago de los Caballeros, República Dominicana</p>
+          <p>📞 (809) 555-1234</p>
+          <p>✉️ info@fincaelprogreso.do</p>
+        </div>
+
+        <div class="pie-columna">
+          <h4>Horario</h4>
+          <p>Lunes a Viernes: 7:00 am - 5:00 pm</p>
+          <p>Sábado: 7:00 am - 1:00 pm</p>
+          <p>Domingo: Cerrado</p>
+        </div>
+      </div>
+
+      <div class="pie-inferior">
+        <p>&copy; <span id="anio-actual"></span> Finca El Progreso. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón volver arriba -->
+  <button class="boton-arriba" aria-label="Volver arriba">↑</button>
+
+  <!-- JS principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>
