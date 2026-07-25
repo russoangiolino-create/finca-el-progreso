@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reportes | Finca El Progreso</title>
+  <meta name="description" content="Informe de producción de leche de la Finca El Progreso generado desde la base de datos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+
+  <!-- ==================== ENCABEZADO / NAVEGACIÓN ==================== -->
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-logo">🐄</span>
+        <span>
+          Finca El Progreso
+          <span class="marca-sub">LECHE Y CARNE BOVINA</span>
+        </span>
+      </a>
+
+      <button class="boton-hamburguesa" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="gestion.html">Gestión</a></li>
+        <li><a href="reportes.html" class="activo" aria-current="page">Reportes</a></li>
+      </ul>
+    </nav>
+    <div class="fondo-overlay"></div>
+  </header>
+
+  <main>
+    <!-- ==================== ENCABEZADO DE LA SECCIÓN ==================== -->
+    <section class="app-encabezado">
+      <div class="contenedor">
+        <span class="app-etiqueta">Informe administrativo</span>
+        <h1>Reporte de Producción de Leche</h1>
+        <p>Informe generado directamente desde la base de datos PostgreSQL con todos los registros almacenados.</p>
+      </div>
+    </section>
+
+    <!-- ==================== REPORTE ==================== -->
+    <section>
+      <div class="contenedor">
+
+        <div class="alerta alerta--error" id="alertaError"></div>
+
+        <!-- Totales -->
+        <div class="resumen" id="resumen">
+          <div class="resumen__item"><strong id="totalRegistros">–</strong><span>Registros totales</span></div>
+          <div class="resumen__item"><strong id="totalLitros">–</strong><span>Litros producidos</span></div>
+          <div class="resumen__item"><strong id="promedioLitros">–</strong><span>Promedio por registro</span></div>
+          <div class="resumen__item"><strong id="totalVacas">–</strong><span>Vacas registradas</span></div>
+        </div>
+
+        <div class="panel">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:1rem;">
+            <h2 class="panel__titulo" style="margin-bottom:0;">Detalle de registros</h2>
+            <button class="boton boton-tierra boton-sm" id="btnImprimir">Imprimir / PDF</button>
+          </div>
+
+          <div class="tabla-scroll">
+            <table class="tabla-datos">
+              <thead>
+                <tr>
+                  <th>Código</th>
+                  <th>Nombre</th>
+                  <th>Raza</th>
+                  <th>Fecha</th>
+                  <th>Cantidad (L)</th>
+                  <th>Turno</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody id="cuerpoReporte">
+                <tr><td colspan="7" class="vacio">Cargando informe...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PIE DE PÁGINA ==================== -->
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div class="pie-columna">
+          <div class="pie-logo">
+            <span>🐄</span>
+            <span>Finca El Progreso</span>
+          </div>
+          <p>Empresa familiar dominicana dedicada a la producción de leche y carne bovina desde hace más de 25 años.</p>
+        </div>
+        <div class="pie-columna">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="gestion.html">Gestión</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+          </ul>
+        </div>
+        <div class="pie-columna">
+          <h4>Contacto</h4>
+          <p>📍 Santiago de los Caballeros, República Dominicana</p>
+          <p>📞 (809) 555-1234</p>
+          <p>✉️ info@fincaelprogreso.do</p>
+        </div>
+        <div class="pie-columna">
+          <h4>Horario</h4>
+          <p>Lunes a Viernes: 7:00 am - 5:00 pm</p>
+          <p>Sábado: 7:00 am - 1:00 pm</p>
+          <p>Domingo: Cerrado</p>
+        </div>
+      </div>
+      <div class="pie-inferior">
+        <p>&copy; <span id="anio-actual"></span> Finca El Progreso. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="boton-arriba" aria-label="Volver arriba">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/reportes.js"></script>
+</body>
+</html>

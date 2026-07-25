@@ -1,0 +1,17 @@
+{
+  "name": "finca-el-progreso",
+  "version": "2.0.0",
+  "description": "Finca El Progreso - Fase 2. Sitio dinamico con Node.js, Express y PostgreSQL. Proceso: Registro de Produccion de Leche.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "Angiolino",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}

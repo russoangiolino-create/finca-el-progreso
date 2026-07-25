@@ -1,0 +1,268 @@
+/* =========================================================
+   FINCA EL PROGRESO - ESTILOS FASE 2 (Gestion y Reportes)
+   Reutiliza las variables definidas en styles.css
+   ========================================================= */
+
+/* Encabezado de las paginas de aplicacion */
+.app-encabezado {
+  background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-claro));
+  color: var(--blanco);
+  padding: 3.2rem 0 2.6rem;
+  text-align: center;
+}
+.app-encabezado h1 {
+  color: var(--blanco);
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+.app-encabezado p {
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 640px;
+  margin: 0 auto;
+}
+.app-etiqueta {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 0.3rem 1rem;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+}
+
+/* Distribucion de la pagina de gestion */
+.layout-gestion {
+  display: grid;
+  grid-template-columns: minmax(300px, 400px) 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Tarjeta / panel */
+.panel {
+  background: var(--blanco);
+  border: 1px solid #e6e0d4;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px var(--sombra);
+  padding: 1.8rem;
+}
+.panel__titulo {
+  font-family: var(--fuente-titulos);
+  font-size: 1.25rem;
+  color: var(--verde-oscuro);
+  margin-bottom: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.panel__titulo::before {
+  content: "";
+  width: 6px;
+  height: 22px;
+  background: var(--tierra);
+  border-radius: 3px;
+}
+
+/* Formulario */
+.form-app {
+  display: grid;
+  gap: 1.1rem;
+}
+.campo-app {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.campo-app label {
+  font-family: var(--fuente-titulos);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--verde-oscuro);
+}
+.campo-app label .req {
+  color: #c0392b;
+}
+.campo-app input,
+.campo-app select,
+.campo-app textarea {
+  padding: 0.7rem 0.85rem;
+  border: 1.5px solid #d9d2c4;
+  border-radius: 10px;
+  font-family: var(--fuente-texto);
+  font-size: 0.95rem;
+  background: #fff;
+  color: var(--texto-oscuro);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.campo-app input:focus,
+.campo-app select:focus,
+.campo-app textarea:focus {
+  outline: none;
+  border-color: var(--verde-claro);
+  box-shadow: 0 0 0 3px rgba(74, 124, 67, 0.18);
+}
+.campo-app textarea {
+  resize: vertical;
+  min-height: 78px;
+}
+.campo-app.con-error input,
+.campo-app.con-error select,
+.campo-app.con-error textarea {
+  border-color: #c0392b;
+  background: #fdf0ef;
+}
+.campo-app__error {
+  color: #c0392b;
+  font-size: 0.8rem;
+  min-height: 1em;
+}
+.form-app__acciones {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-top: 0.3rem;
+}
+
+/* Botones extra */
+.boton-sm {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.82rem;
+  border-radius: 8px;
+}
+.boton-tierra {
+  background: var(--tierra);
+  color: var(--blanco);
+}
+.boton-tierra:hover {
+  background: #744d31;
+}
+.boton-peligro {
+  background: transparent;
+  color: #c0392b;
+  border: 2px solid #c0392b;
+}
+.boton-peligro:hover {
+  background: #c0392b;
+  color: #fff;
+}
+.boton-fantasma {
+  background: transparent;
+  color: var(--gris-suave);
+  border: 2px solid #d9d2c4;
+}
+.boton-fantasma:hover {
+  border-color: var(--gris-suave);
+}
+
+/* Alertas de exito / error */
+.alerta {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  margin-bottom: 1rem;
+  display: none;
+}
+.alerta.visible {
+  display: block;
+}
+.alerta--exito {
+  background: #e6f4ea;
+  color: #1e7d45;
+  border: 1px solid #b8e0c6;
+}
+.alerta--error {
+  background: #fdecea;
+  color: #c0392b;
+  border: 1px solid #f3c6c1;
+}
+
+/* Tabla de datos */
+.tabla-scroll {
+  overflow-x: auto;
+  border: 1px solid #e6e0d4;
+  border-radius: 12px;
+}
+.tabla-datos {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  background: var(--blanco);
+}
+.tabla-datos thead {
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+}
+.tabla-datos th,
+.tabla-datos td {
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+  white-space: nowrap;
+}
+.tabla-datos tbody tr {
+  border-top: 1px solid #ece6da;
+}
+.tabla-datos tbody tr:nth-child(even) {
+  background: var(--crema);
+}
+.tabla-datos td.acciones {
+  display: flex;
+  gap: 0.4rem;
+}
+
+/* Insignias */
+.insignia {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.insignia--activo {
+  background: #e6f4ea;
+  color: #1e7d45;
+}
+.insignia--turno {
+  background: #eef3e8;
+  color: var(--verde-oscuro);
+}
+
+/* Resumen (tarjetas de totales en Reportes) */
+.resumen {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.6rem;
+}
+.resumen__item {
+  flex: 1;
+  min-width: 150px;
+  background: var(--blanco);
+  border: 1px solid #e6e0d4;
+  border-radius: 12px;
+  padding: 1.1rem 1.3rem;
+}
+.resumen__item strong {
+  font-family: var(--fuente-titulos);
+  font-size: 1.9rem;
+  color: var(--verde-oscuro);
+  display: block;
+}
+.resumen__item span {
+  font-size: 0.82rem;
+  color: var(--gris-suave);
+}
+
+/* Estado vacio */
+.vacio {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: var(--gris-suave);
+}
+
+/* Responsivo */
+@media (max-width: 860px) {
+  .layout-gestion {
+    grid-template-columns: 1fr;
+  }
+}

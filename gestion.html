@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Producción | Finca El Progreso</title>
+  <meta name="description" content="Registro de producción de leche de la Finca El Progreso: agregar, consultar, modificar y eliminar registros." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+
+  <!-- ==================== ENCABEZADO / NAVEGACIÓN ==================== -->
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-logo">🐄</span>
+        <span>
+          Finca El Progreso
+          <span class="marca-sub">LECHE Y CARNE BOVINA</span>
+        </span>
+      </a>
+
+      <button class="boton-hamburguesa" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="menu-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="gestion.html" class="activo" aria-current="page">Gestión</a></li>
+        <li><a href="reportes.html">Reportes</a></li>
+      </ul>
+    </nav>
+    <div class="fondo-overlay"></div>
+  </header>
+
+  <main>
+    <!-- ==================== ENCABEZADO DE LA SECCIÓN ==================== -->
+    <section class="app-encabezado">
+      <div class="contenedor">
+        <span class="app-etiqueta">Proceso de la finca</span>
+        <h1>Gestión de Producción de Leche</h1>
+        <p>Registra el ordeño diario por vaca. Puedes agregar, consultar, modificar y eliminar registros.</p>
+      </div>
+    </section>
+
+    <!-- ==================== APLICACIÓN ==================== -->
+    <section>
+      <div class="contenedor layout-gestion">
+
+        <!-- Formulario -->
+        <div class="panel">
+          <h2 class="panel__titulo" id="tituloFormulario">Registrar producción</h2>
+
+          <div class="alerta alerta--exito" id="alertaExito"></div>
+          <div class="alerta alerta--error" id="alertaError"></div>
+
+          <form class="form-app" id="formProduccion" novalidate>
+            <input type="hidden" id="registroId" />
+
+            <div class="campo-app">
+              <label for="ganado_id">Vaca <span class="req">*</span></label>
+              <select id="ganado_id" name="ganado_id" required>
+                <option value="">Selecciona una vaca...</option>
+              </select>
+              <span class="campo-app__error" data-error="ganado_id"></span>
+            </div>
+
+            <div class="campo-app">
+              <label for="fecha">Fecha <span class="req">*</span></label>
+              <input type="date" id="fecha" name="fecha" required />
+              <span class="campo-app__error" data-error="fecha"></span>
+            </div>
+
+            <div class="campo-app">
+              <label for="cantidad_litros">Cantidad (litros) <span class="req">*</span></label>
+              <input type="number" id="cantidad_litros" name="cantidad_litros"
+                     step="0.1" min="0.1" max="100" placeholder="Ej: 18.5" required />
+              <span class="campo-app__error" data-error="cantidad_litros"></span>
+            </div>
+
+            <div class="campo-app">
+              <label for="turno">Turno <span class="req">*</span></label>
+              <select id="turno" name="turno" required>
+                <option value="">Selecciona un turno...</option>
+                <option value="Manana">Mañana</option>
+                <option value="Tarde">Tarde</option>
+                <option value="Noche">Noche</option>
+              </select>
+              <span class="campo-app__error" data-error="turno"></span>
+            </div>
+
+            <div class="campo-app">
+              <label for="observaciones">Observaciones</label>
+              <textarea id="observaciones" name="observaciones" maxlength="250"
+                        placeholder="Opcional (máx. 250 caracteres)"></textarea>
+              <span class="campo-app__error" data-error="observaciones"></span>
+            </div>
+
+            <div class="form-app__acciones">
+              <button type="submit" class="boton boton-primario boton-sm" id="btnGuardar">Guardar registro</button>
+              <button type="button" class="boton boton-fantasma boton-sm" id="btnCancelar" hidden>Cancelar edición</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Listado -->
+        <div class="panel">
+          <h2 class="panel__titulo">Registros almacenados</h2>
+          <div class="tabla-scroll">
+            <table class="tabla-datos">
+              <thead>
+                <tr>
+                  <th>Código</th>
+                  <th>Vaca</th>
+                  <th>Fecha</th>
+                  <th>Litros</th>
+                  <th>Turno</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="cuerpoTabla">
+                <tr><td colspan="6" class="vacio">Cargando registros...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PIE DE PÁGINA ==================== -->
+  <footer class="pie-pagina">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div class="pie-columna">
+          <div class="pie-logo">
+            <span>🐄</span>
+            <span>Finca El Progreso</span>
+          </div>
+          <p>Empresa familiar dominicana dedicada a la producción de leche y carne bovina desde hace más de 25 años.</p>
+        </div>
+        <div class="pie-columna">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="gestion.html">Gestión</a></li>
+            <li><a href="reportes.html">Reportes</a></li>
+          </ul>
+        </div>
+        <div class="pie-columna">
+          <h4>Contacto</h4>
+          <p>📍 Santiago de los Caballeros, República Dominicana</p>
+          <p>📞 (809) 555-1234</p>
+          <p>✉️ info@fincaelprogreso.do</p>
+        </div>
+        <div class="pie-columna">
+          <h4>Horario</h4>
+          <p>Lunes a Viernes: 7:00 am - 5:00 pm</p>
+          <p>Sábado: 7:00 am - 1:00 pm</p>
+          <p>Domingo: Cerrado</p>
+        </div>
+      </div>
+      <div class="pie-inferior">
+        <p>&copy; <span id="anio-actual"></span> Finca El Progreso. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="boton-arriba" aria-label="Volver arriba">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/gestion.js"></script>
+</body>
+</html>
